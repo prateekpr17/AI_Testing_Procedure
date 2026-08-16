@@ -1,0 +1,18 @@
+# Node.js
+node_modules/
+dist/
+
+# Environment / secrets
+.env
+.env.local
+
+# Test artifacts
+test-results/
+playwright-report/
+
+# Command Code internal state
+.commandcode/
+
+# OS
+.DS_Store
+Thumbs.db
