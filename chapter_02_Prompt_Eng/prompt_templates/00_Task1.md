@@ -1,7 +1,3 @@
 #### Task :  Write a Selenium Code for the Sales Force login  [login.salesforce.com/?locale=in](https://login.salesforce.com/?locale=in) 
 
 
-Say Hello
-hello
-New10
-new 11
